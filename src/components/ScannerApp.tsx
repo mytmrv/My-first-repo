@@ -31,7 +31,7 @@ const DEFAULT_ALERT: AlertRule = {
   minGainPct: 8,
   gainSession: "any",
   minRelVolume: 3,
-  maxFloatM: 20,
+  maxFloatM: 100,
   minFloatM: null,
 };
 

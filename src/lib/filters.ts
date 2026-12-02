@@ -2,10 +2,10 @@ import type { AlertRule, MarketSession, ScanFilters, ScanQuote } from "./types";
 
 export const DEFAULT_FILTERS: ScanFilters = {
   minFloatM: null,
-  maxFloatM: 50,
-  minGainPct: 5,
+  maxFloatM: null,
+  minGainPct: 3,
   gainSession: "any",
-  minRelVolume: 2,
+  minRelVolume: 1.5,
   minPrice: 1,
   maxPrice: null,
   regions: [],

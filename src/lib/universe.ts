@@ -103,6 +103,10 @@ export const UNIVERSE: UniverseTicker[] = [
   { symbol: "9988.HK", name: "Alibaba HK", exchange: "HKEX", region: "HK", providerSymbol: "9988:HKEX", floatMillionsHint: 17000 },
   { symbol: "3690.HK", name: "Meituan", exchange: "HKEX", region: "HK", providerSymbol: "3690:HKEX", floatMillionsHint: 4800 },
   { symbol: "1810.HK", name: "Xiaomi", exchange: "HKEX", region: "HK", providerSymbol: "1810:HKEX", floatMillionsHint: 17800 },
+  { symbol: "9626.HK", name: "Bilibili", exchange: "HKEX", region: "HK", providerSymbol: "9626:HKEX", floatMillionsHint: 280 },
+  { symbol: "9868.HK", name: "XPeng HK", exchange: "HKEX", region: "HK", providerSymbol: "9868:HKEX", floatMillionsHint: 420 },
+  { symbol: "2259.HK", name: "Zijin Gold Intl", exchange: "HKEX", region: "HK", providerSymbol: "2259:HKEX", floatMillionsHint: 48 },
+  { symbol: "4385.T", name: "Mercari", exchange: "TSE", region: "JP", providerSymbol: "4385:JPX", floatMillionsHint: 62 },
   { symbol: "9618.HK", name: "JD.com HK", exchange: "HKEX", region: "HK", providerSymbol: "9618:HKEX", floatMillionsHint: 2400 },
 
   // Australia
