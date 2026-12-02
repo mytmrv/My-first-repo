@@ -1,35 +1,35 @@
 # Pulseboard
 
-Global stock scanner with filters for:
+Global stock scanner with filters for float, relative volume, and % gain across pre-market, regular, and after-hours sessions. Covers US + international tickers (CA, UK, EU, JP, HK, AU).
 
-- **Float** (min / max shares outstanding in the public float)
-- **% gain** across **pre-market**, **regular**, and **after-hours**
-- **Relative volume** (current volume ÷ average volume)
-- **US + international** tickers (CA, UK, EU, JP, HK, AU)
-
-## Live data
-
-Set one of these secrets / env vars:
-
-1. **`TWELVE_DATA_API_KEY`** (preferred) — quotes with extended-hours fields + statistics float
-2. **`FINNHUB_API_KEY`** — broader free quote throughput; weaker dedicated pre/AH split
-
-Without a key, Pulseboard runs on a labeled **sample tape** so filters and alerts still work.
-
-Optional tuning:
-
-- `SCAN_SYMBOL_LIMIT` — how many universe symbols to refresh (default `48`)
-- `FLOAT_ENRICH_LIMIT` — how many top movers get live float enrichment (default `6`)
-
-## Develop
+## Run on your computer
 
 ```bash
+git clone https://github.com/mytmrv/My-first-repo.git
+cd My-first-repo
 npm install
 npm run dev
 ```
 
-Open [http://127.0.0.1:3000](http://127.0.0.1:3000).
+Open [http://localhost:3000](http://localhost:3000).
 
-## Alerts
+## Live market data
 
-Alert rules, filters, sound, and browser notifications persist in `localStorage`. Arm a rule, then enable notifications in the browser when prompted.
+Set one of these environment variables:
+
+1. `TWELVE_DATA_API_KEY` (preferred) — extended-hours quotes + float statistics  
+2. `FINNHUB_API_KEY` — solid free quotes; weaker dedicated pre/AH split  
+
+Without a key, Pulseboard uses a labeled sample tape so filters and alerts still work.
+
+Optional:
+
+- `SCAN_SYMBOL_LIMIT` (default `48`)
+- `FLOAT_ENRICH_LIMIT` (default `6`)
+
+## Production build
+
+```bash
+npm run build
+npm run start
+```
